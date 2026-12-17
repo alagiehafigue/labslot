@@ -42,7 +42,7 @@ function Footer() {
             </li>
             <li>
               <Link
-                to='https://github.com/alagiehafigue/resource-booking-app'
+                to='https://github.com/alagiehafigue/labslot'
                 className='footer__link'
                 target='_blanck'
               >
